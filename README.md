@@ -8,21 +8,21 @@ On Ikhter, I built tools for recruitment agencies to manage candidate profiles a
 
 I study software engineering at **Addis Ababa Science and Technology University** and expect to graduate in June 2027. I’m an ALX Africa backend development graduate and a recipient of the Presidential Award for Academic Excellence.
 
-[LinkedIn](https://www.linkedin.com/in/abdulaziz-mohs/) &nbsp; · &nbsp; [Email me](mailto:accoabdulazizmohammed@gmail.com)
+<a href="https://www.linkedin.com/in/abdulaziz-mohs/"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/link-linkedin-dark.svg"><img src="./profile/link-linkedin.svg" height="34" align="middle" alt="LinkedIn"></picture></a> &nbsp;&nbsp; <a href="mailto:accoabdulazizmohammed@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/link-email-dark.svg"><img src="./profile/link-email.svg" height="34" align="middle" alt="Email me"></picture></a>
 
 ## Selected projects
 
-### <img src="./profile/guide.svg" width="30" align="middle" alt=""> &nbsp;[GovGuide](https://github.com/abdulaziz-moh/GovGuide)
+### <a href="https://github.com/abdulaziz-moh/GovGuide"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/link-civic-dark.svg"><img src="./profile/link-civic.svg" height="34" align="middle" alt="GovGuide"></picture></a>
 
 GovGuide helps people find out which documents to bring and what to do next when applying for a government service. Readers can rate each guide and open support tickets in the mobile app.
 
-[Django web app](https://github.com/abdulaziz-moh/GovGuide) &nbsp; · &nbsp; [Flutter mobile app](https://github.com/abdulaziz-moh/GOVGUIDE_MOBILE)
+<a href="https://github.com/abdulaziz-moh/GovGuide"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/link-django-dark.svg"><img src="./profile/link-django.svg" height="26" align="middle" alt="Django web app"></picture></a> &nbsp;&nbsp; <a href="https://github.com/abdulaziz-moh/GOVGUIDE_MOBILE"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/link-flutter-dark.svg"><img src="./profile/link-flutter.svg" height="26" align="middle" alt="Flutter mobile app"></picture></a>
 
-### <img src="./profile/pet.svg" width="30" align="middle" alt=""> &nbsp;[Adopt a Procrastinator](https://github.com/abdulaziz-moh/adopt-a-procrastinator)
+### <a href="https://github.com/abdulaziz-moh/adopt-a-procrastinator"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/link-game-dark.svg"><img src="./profile/link-game.svg" height="34" align="middle" alt="Adopt a Procrastinator"></picture></a>
 
 Finish a task in real life and your virtual pet grows. This React game saves your progress in the browser, so you can play without an account.
 
-[Play the game](https://adopt-a-procrastinator.vercel.app/) &nbsp; · &nbsp; [Explore the game logic](https://github.com/abdulaziz-moh/adopt-a-procrastinator/blob/main/src/game.js)
+<a href="https://adopt-a-procrastinator.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/link-play-dark.svg"><img src="./profile/link-play.svg" height="26" align="middle" alt="Play the game"></picture></a> &nbsp;&nbsp; <a href="https://github.com/abdulaziz-moh/adopt-a-procrastinator/blob/main/src/game.js"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/link-logic-dark.svg"><img src="./profile/link-logic.svg" height="26" align="middle" alt="Explore the game logic"></picture></a>
 
 ## GitHub activity
 
@@ -40,7 +40,7 @@ Finish a task in real life and your virtual pet grows. This React game saves you
 
 ## Algorithms in Python
 
-My [A2SV collection](https://github.com/abdulaziz-moh/A2SV_Solved_Questions) covers LeetCode and Codeforces problems. Each diagram links to my solution.
+My <a href="https://github.com/abdulaziz-moh/A2SV_Solved_Questions"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/link-a2sv-dark.svg"><img src="./profile/link-a2sv.svg" height="20" align="middle" alt="A2SV collection"></picture></a> covers LeetCode and Codeforces problems. Each diagram links to my solution.
 
 <p align="center">
   <a href="https://github.com/abdulaziz-moh/A2SV_Solved_Questions/blob/main/leetcode/0200-number-of-islands/0200-number-of-islands.py"><img src="./profile/islands.svg" alt="Number of Islands using depth-first search" width="248"></a>
