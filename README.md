@@ -24,6 +24,20 @@ Finish a task in real life and your virtual pet grows. This React game saves you
 
 [Play the game](https://adopt-a-procrastinator.vercel.app/) &nbsp; · &nbsp; [Explore the game logic](https://github.com/abdulaziz-moh/adopt-a-procrastinator/blob/main/src/game.js)
 
+## GitHub activity
+
+<p align="center">
+  <a href="https://github.com/abdulaziz-moh#js-contribution-activity-description">
+    <picture>
+      <source media="(max-width: 550px)" srcset="./profile/stats-compact.svg">
+      <img src="./profile/stats.svg" width="780" alt="GitHub stats for the last 365 days and totals for public repositories, stars and pull requests">
+    </picture>
+  </a>
+  <br>
+  <a href="https://github.com/abdulaziz-moh#js-contribution-activity-description"><img src="./profile/streak.svg" width="388" alt="Current and longest contribution streaks and activity over the last 28 days"></a>
+  <a href="https://github.com/abdulaziz-moh?tab=repositories"><img src="./profile/top-langs.svg" width="388" alt="Most used languages by code size across public repositories, excluding forks"></a>
+</p>
+
 ## Algorithms in Python
 
 My [A2SV collection](https://github.com/abdulaziz-moh/A2SV_Solved_Questions) covers LeetCode and Codeforces problems. Each diagram links to my solution.
