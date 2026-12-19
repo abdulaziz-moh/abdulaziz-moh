@@ -1,70 +1,42 @@
-<h1 align="center">👋 Hi, I'm Abdulaziz Mohammedsani</h1>
-<h3 align="center">🚀 Software Engineering Student | Backend Developer | A2SVian</h3>
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/abdulaziz-mohs/">LinkedIn</a>
-  •
-  <a href="mailto:accoabdulazizmohammed@gmail.com">Email</a>
+<p>
+  <img src="./profile/addis.webp" width="100%" alt="Abdulaziz Mohammedsani, Software Engineer. The Addis Ababa skyline at sunset.">
 </p>
 
-🎓 Software Engineering Student at **Addis Ababa Science and Technology University (AASTU)**  
-🎓 Backend Development Graduate from **ALX**  
-🧠 **A2SVian** — Active student at **A2SV (Africa to Silicon Valley)**  
-🏆 Presidential Award Recipient for Academic Excellence
+I build **Python APIs** with Django and FastAPI in Addis Ababa, Ethiopia. On the frontend, I work with TypeScript and React.
 
-I am passionate about building scalable backend systems, designing clean architectures, and solving complex algorithmic problems. At **A2SV**, I continuously strengthen my Data Structures and Algorithms skills while sharpening my problem-solving mindset.
+On Ikhter, I built tools for recruitment agencies to manage candidate profiles and share their agency’s feed with clients.
 
-My long-term goal is to build impactful systems that improve transparency and efficiency in real-world institutions.
+I study software engineering at **Addis Ababa Science and Technology University** and expect to graduate in June 2027. I’m an ALX Africa backend development graduate and a recipient of the Presidential Award for Academic Excellence.
 
----
+[LinkedIn](https://www.linkedin.com/in/abdulaziz-mohs/) &nbsp; · &nbsp; [Email me](mailto:accoabdulazizmohammed@gmail.com)
 
-## 🛠️ Tech Stack
+## Selected projects
 
-| Area | Technologies |
-| --- | --- |
-| **Languages** | `Python` `JavaScript` `PHP` `C++` `Java` |
-| **Frameworks** | `Django` `Next.js` `NestJS` |
-| **Databases** | `MySQL` `PostgreSQL` |
-| **Tools & DevOps** | `Git` `GitHub` `Bash` `Docker` |
+### <img src="./profile/guide.svg" width="30" align="middle" alt=""> &nbsp;[GovGuide](https://github.com/abdulaziz-moh/GovGuide)
 
----
+GovGuide helps people find out which documents to bring and what to do next when applying for a government service. Readers can rate each guide and open support tickets in the mobile app.
 
-## 📊 GitHub Stats
+[Django web app](https://github.com/abdulaziz-moh/GovGuide) &nbsp; · &nbsp; [Flutter mobile app](https://github.com/abdulaziz-moh/GOVGUIDE_MOBILE)
+
+### <img src="./profile/pet.svg" width="30" align="middle" alt=""> &nbsp;[Adopt a Procrastinator](https://github.com/abdulaziz-moh/adopt-a-procrastinator)
+
+Finish a task in real life and your virtual pet grows. This React game saves your progress in the browser, so you can play without an account.
+
+[Play the game](https://adopt-a-procrastinator.vercel.app/) &nbsp; · &nbsp; [Explore the game logic](https://github.com/abdulaziz-moh/adopt-a-procrastinator/blob/main/src/game.js)
+
+## Algorithms in Python
+
+My [A2SV collection](https://github.com/abdulaziz-moh/A2SV_Solved_Questions) covers LeetCode and Codeforces problems. Each diagram links to my solution.
 
 <p align="center">
-  <img src="./profile/stats.svg" alt="Abdulaziz's GitHub stats" height="170" />
-  <img src="./profile/top-langs.svg" alt="Abdulaziz's top languages" height="170" />
+  <a href="https://github.com/abdulaziz-moh/A2SV_Solved_Questions/blob/main/leetcode/0200-number-of-islands/0200-number-of-islands.py"><img src="./profile/islands.svg" alt="Number of Islands using depth-first search" width="248"></a>
+  <a href="https://github.com/abdulaziz-moh/A2SV_Solved_Questions/blob/main/leetcode/0207-course-schedule/0207-course-schedule.py"><img src="./profile/courses.svg" alt="Course Schedule using cycle detection" width="248"></a>
+  <a href="https://github.com/abdulaziz-moh/A2SV_Solved_Questions/blob/main/leetcode/0239-sliding-window-maximum/0239-sliding-window-maximum.py"><img src="./profile/window.svg" alt="Sliding Window Maximum using a monotonic deque" width="248"></a>
 </p>
 
----
+## Tools I use
 
-## 📌 Featured Project — GovGuide
-
-<a href="https://github.com/abdulaziz-moh/GovGuide">
-  <img src="./profile/govguide.svg" alt="GovGuide repository card" />
-</a>
-
-**[GovGuide](https://github.com/abdulaziz-moh/GovGuide)** makes government services and processes easier to understand through searchable, step-by-step guides, clear requirements, and community feedback.
-
-**Built with:** `Django` `Python` `MySQL` `HTML` `CSS` `JavaScript`
-
----
-
-## 🎯 Current Focus
-
-- 🧠 Advanced Data Structures & Algorithms through A2SV
-- 🏗️ Scalable backend architecture
-- 🔐 Secure and transparent system design
-- ⚡ Performance optimization
-- 🐳 Containerized development and deployment with Docker
-
----
-
-## 🌍 Connect With Me
-
-- **LinkedIn:** [Abdulaziz Mohammed](https://www.linkedin.com/in/abdulaziz-mohs/)
-- **Email:** [accoabdulazizmohammed@gmail.com](mailto:accoabdulazizmohammed@gmail.com)
-
----
-
-> I focus on consistent progress.
+<p align="center">
+  <img src="./profile/backend.svg" width="374" alt="Python, Django, FastAPI, PostgreSQL, MySQL">
+  <img src="./profile/tools.svg" width="374" alt="TypeScript, React, Next.js, Docker, Git">
+</p>
