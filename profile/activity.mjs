@@ -194,6 +194,8 @@ function overview(s, compact=false) {
 function streak(s) {
   const span=(end,n)=> n<=0?'': n===1 ? dateLabel(end,true) :
     dateLabel(offset(end,1-n),yearOf(offset(end,1-n))!==yearOf(end))+' – '+dateLabel(end,true);
+  const daysLabel = n => count(n)+(n===1?' day':' days');
+  const last28 = s.recent.reduce((a,b)=>a+b,0);
   const currentEnd = s.days.get(s.today) ? s.today : offset(s.today,-1);
   const currentLabel = span(currentEnd,s.current) || 'Through '+dateLabel(s.today);
   const bestLabel = span(s.bestEnd,s.best);
@@ -202,17 +204,17 @@ function streak(s) {
   let art=stars(386,51,13)+at(20,14,flame,.82)+text(54,36,'Contribution streak',20,cream,700);
   for(const [x,n,label,color,range] of [[101,s.current,'Current',mint,currentLabel],[285,s.best,'Longest',gold,bestLabel]]){
     art+=text(x,72,label,14,muted,500,'middle');
-    art+=text(x,110,count(n)+' '+(n===1?'day':'days'),31,color,700,'middle');
+    art+=text(x,110,daysLabel(n),31,color,700,'middle');
     art+=text(x,133,range,12.5,cream,500,'middle');
   }
   art+=stroke('M194 60V135M22 152H366','#35487b',1);
-  art+=text(22,176,'Last 28 days',13,muted,550)+text(366,176,count(s.recent.reduce((a,b)=>a+b,0))+' contributions',13,cream,550,'end');
+  art+=text(22,176,'Last 28 days',13,muted,550)+text(366,176,count(last28)+(last28===1?' contribution':' contributions'),13,cream,550,'end');
   s.recent.forEach((n,i)=>{
     const c=n===0?'#304477':n<3?'#51a6c1':n<6?mint:n<10?gold:'#ff9360';
     art+=rect(22+i*12.4,187,9.5,16,c,2);
   });
   art+=text(22,225,dateLabel(offset(s.today,-27)),12,muted)+text(366,225,dateLabel(s.today),12,muted,500,'end');
-  return card(388,244,'Contribution streak',`Current: ${s.current} days, ${currentLabel}. Longest: ${s.best} days, ${bestLabel}.`,art);
+  return card(388,244,'Contribution streak',`Current streak of ${daysLabel(s.current)}, ${currentLabel}. Longest streak of ${daysLabel(s.best)}, ${bestLabel}.`,art);
 }
 
 function languages(s) {
